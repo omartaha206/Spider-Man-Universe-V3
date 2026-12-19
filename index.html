@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore the movies, characters, comics, and worlds of the Spider-Man Universe.">
+    <title>Spider-Man Universe V3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    <aside class="sidebar" aria-label="Sidebar">
+        <div class="sidebar__brand" aria-label="Spider-Man Universe logo">
+            <span class="sidebar__brand-name">SPIDER-MAN</span>
+            <span class="sidebar__brand-caption">UNIVERSE</span>
+        </div>
+
+        <nav class="sidebar__navigation" aria-label="Main navigation">
+            <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link" href="index.html#home" aria-current="page">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/movies.html">Movies</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/characters.html">Characters</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/spider-verse.html">Spider-Verse</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/comics.html">Comics</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="topbar__site-name" href="index.html#home">Spider-Man Universe</a>
+            <form class="topbar__search" role="search" action="pages/search.php" method="get">
+                <label class="visually-hidden" for="site-search">Search the Spider-Man Universe</label>
+                <input class="form-control" id="site-search" name="q" type="search" placeholder="Search the universe" autocomplete="off">
+                <button class="btn" type="submit">Search</button>
+            </form>
+        </header>
+
+        <main id="main-content">
+            <section class="hero" id="home" aria-labelledby="hero-title">
+                <img class="hero__background" src="assets/images/Backgrounds/imge-spider2.jpeg" alt="" aria-hidden="true">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">One hero. Many worlds.</p>
+                    <h1 id="hero-title">SPIDER-MAN UNIVERSE</h1>
+                    <p class="hero__description">Swing into the stories, heroes, and unforgettable adventures that make every Spider-Man world unique.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-primary" href="pages/movies.html">Explore Movies</a>
+                        <a class="btn btn-outline-light" href="pages/characters.html">Discover Characters</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="popular-movies" aria-labelledby="popular-movies-title">
+                <h2 id="popular-movies-title">Popular Movies</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 mt-1">
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/spider%20man%20poster%201%20(1).jpg" alt="Spider-Man movie poster featuring Tobey Maguire">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man</h3>
+                                <p class="card-text text-secondary">2002</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/spider%20man%20poster%202%20(1).jpg" alt="Spider-Man 2 movie poster featuring Spider-Man and Mary Jane">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man 2</h3>
+                                <p class="card-text text-secondary">2004</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/spider%20man%20poster%203%20(1).jpg" alt="Spider-Man 3 movie poster featuring Spider-Man in red and black suits">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man 3</h3>
+                                <p class="card-text text-secondary">2007</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/The%20Amazing%20Spider-Man.jpg" alt="The Amazing Spider-Man movie poster featuring Andrew Garfield">
+                            <div class="card-body">
+                                <h3 class="card-title h5">The Amazing Spider-Man</h3>
+                                <p class="card-text text-secondary">2012</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/The Amazing Spider-Man 2.jpg" alt="The Amazing Spider-Man 2 movie poster">
+                            <div class="card-body">
+                                <h3 class="card-title h5">The Amazing Spider-Man 2</h3>
+                                <p class="card-text text-secondary">2014</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/Spider-Man Homecoming.jpg" alt="Spider-Man: Homecoming movie poster">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man: Homecoming</h3>
+                                <p class="card-text text-secondary">2017</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/Spider-Man Far From Home.jpg" alt="Spider-Man: Far From Home movie poster">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man: Far From Home</h3>
+                                <p class="card-text text-secondary">2019</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top" loading="lazy" decoding="async" src="assets/images/movies/spider%20man%20no%20way%20home%20.jpg" alt="Spider-Man: No Way Home movie poster">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man: No Way Home</h3>
+                                <p class="card-text text-secondary">2021</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="characters" aria-labelledby="characters-title">
+                <h2 id="characters-title">Our Characters</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 mt-1">
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/characters/Tobey%20Maguire%20Era.jpg" alt="Tobey Maguire wearing the classic Spider-Man suit" width="400" height="600">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Tobey Maguire</h3>
+                                <p class="card-text text-secondary">Peter Parker</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/characters/andro.jpg" alt="Andrew Garfield wearing the Amazing Spider-Man suit" width="400" height="600">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Andrew Garfield</h3>
+                                <p class="card-text text-secondary">Peter Parker</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/characters/tome.jpg" alt="Tom Holland wearing the Spider-Man suit" width="400" height="600">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Tom Holland</h3>
+                                <p class="card-text text-secondary">Peter Parker</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/characters/Miles%20Morales.jpg" alt="Miles Morales in his black and red Spider-Man suit" width="400" height="600">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Miles Morales</h3>
+                                <p class="card-text text-secondary">Brooklyn's Spider-Man</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/characters/Gwen%20Stacy.jpg" alt="Spider-Gwen wearing her white hood and spider suit" width="400" height="600">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Gwen</h3>
+                                <p class="card-text text-secondary">Gwen Stacy</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="spider-verse" aria-labelledby="spider-verse-title">
+                <h2 id="spider-verse-title">Spider-Verse</h2>
+                <div class="row row-cols-1 row-cols-lg-2 g-4 mt-1">
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/Spider-Verse/imge-spider8.jpeg" alt="Spider-Man, Miles Morales, Spider-Gwen, and other heroes together in a colorful Spider-Verse scene">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man: Into the Spider-Verse</h3>
+                                <p class="card-text text-secondary">2018</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/Spider-Verse/imge-spider9.jpeg" alt="Miles Morales surrounded by Spider-people from across the multiverse">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man: Across the Spider-Verse</h3>
+                                <p class="card-text text-secondary">2023</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="latest-comics" aria-labelledby="latest-comics-title">
+                <h2 id="latest-comics-title">Spider-Man Artwork</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4 mt-1">
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/Backgrounds/imge-spider2.jpeg" alt="Spider-Man leaping through a collage of comic panels">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man Comic Art</h3>
+                                <p class="card-text text-secondary">Explore the artistic world of Spider-Man.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/branding/spider-verse-bg.jpg" alt="Spider-Heroes from across the Spider-Verse">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Marvel Universe</h3>
+                                <p class="card-text text-secondary">Discover the heroes and characters across the Marvel universe.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" loading="lazy" decoding="async" src="assets/images/Spider-Verse/imge-spider6.jpg" alt="A comic-style montage of Spider-Man villains">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man Villains</h3>
+                                <p class="card-text text-secondary">Explore the iconic villains of Spider-Man's world.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Spider-Man Universe V3</p>
+            <nav aria-label="Footer navigation">
+                <a href="pages/about.html">About</a>
+                <a href="pages/gallery.html">Gallery</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

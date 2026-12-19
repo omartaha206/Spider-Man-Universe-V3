@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Spider-Man-inspired artwork, Marvel imagery, and the heroes and villains of this universe.">
+    <title>Comics &amp; Artwork | Spider-Man Universe V3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    <aside class="sidebar" aria-label="Sidebar">
+        <div class="sidebar__brand" aria-label="Spider-Man Universe logo">
+            <span class="sidebar__brand-name">SPIDER-MAN</span>
+            <span class="sidebar__brand-caption">UNIVERSE</span>
+        </div>
+
+        <nav class="sidebar__navigation" aria-label="Main navigation">
+            <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link" href="../index.html#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+                <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+                <li class="nav-item"><a class="nav-link" href="spider-verse.html">Spider-Verse</a></li>
+                <li class="nav-item"><a class="nav-link" href="comics.html#latest-comics" aria-current="page">Comics</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="site-shell comics-page">
+        <header class="topbar">
+            <a class="topbar__site-name" href="../index.html#home">Spider-Man Universe</a>
+            <form class="topbar__search" role="search" action="search.php" method="get">
+                <label class="visually-hidden" for="site-search">Search the Spider-Man Universe</label>
+                <input class="form-control" id="site-search" name="q" type="search" placeholder="Search the universe" autocomplete="off">
+                <button class="btn" type="submit">Search</button>
+            </form>
+        </header>
+
+        <main id="main-content">
+            <section class="hero comics-page__hero" aria-labelledby="comics-hero-title">
+                <img class="hero__background" src="../assets/images/Backgrounds/register-bg.jpeg" alt="" aria-hidden="true">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">Art, heroes, and legends</p>
+                    <h1 id="comics-hero-title">SPIDER-MAN COMICS &amp; ARTWORK</h1>
+                    <p class="hero__description">Explore Spider-Man-inspired illustrations, the wider Marvel universe, and the villains who challenge its heroes.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-primary" href="#latest-comics">Explore the Artwork</a>
+                        <a class="btn btn-outline-light" href="characters.html">Meet the Characters</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="latest-comics" aria-labelledby="artwork-gallery-title">
+                <h2 id="artwork-gallery-title">Spider-Man Artwork</h2>
+                <p class="comics-page__note">These images are illustrations from the project collection, not official comic book issues or covers.</p>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4 mt-1 comics-page__grid">
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light comics-page__card">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" src="../assets/images/Backgrounds/imge-spider2.jpeg" alt="Spider-Man artwork arranged among colorful comic panels" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man Comic Art</h3>
+                                <p class="card-text text-secondary">Explore the artistic world of Spider-Man.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light comics-page__card">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" src="../assets/images/branding/spider-verse-bg.jpg" alt="Spider-Heroes united across the multiverse" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Marvel Universe</h3>
+                                <p class="card-text text-secondary">Discover the heroes and characters across the Marvel universe.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light comics-page__card">
+                            <div class="ratio ratio-16x9">
+                                <img class="card-img-top object-fit-cover" src="../assets/images/Spider-Verse/imge-spider6.jpg" alt="A comic-style montage of Spider-Man villains" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Man Villains</h3>
+                                <p class="card-text text-secondary">Explore the iconic villains of Spider-Man's world.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Spider-Man Universe V3</p>
+            <nav aria-label="Footer navigation">
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet the Spider-heroes and the people behind their masks across the Spider-Man Universe.">
+    <title>Characters | Spider-Man Universe V3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    <aside class="sidebar" aria-label="Sidebar">
+        <div class="sidebar__brand" aria-label="Spider-Man Universe logo">
+            <span class="sidebar__brand-name">SPIDER-MAN</span>
+            <span class="sidebar__brand-caption">UNIVERSE</span>
+        </div>
+
+        <nav class="sidebar__navigation" aria-label="Main navigation">
+            <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link" href="../index.html#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+                <li class="nav-item"><a class="nav-link" href="characters.html#characters" aria-current="page">Characters</a></li>
+                <li class="nav-item"><a class="nav-link" href="spider-verse.html">Spider-Verse</a></li>
+                <li class="nav-item"><a class="nav-link" href="comics.html">Comics</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="site-shell characters-page">
+        <header class="topbar">
+            <a class="topbar__site-name" href="../index.html#home">Spider-Man Universe</a>
+            <form class="topbar__search" role="search" action="search.php" method="get">
+                <label class="visually-hidden" for="site-search">Search the Spider-Man Universe</label>
+                <input class="form-control" id="site-search" name="q" type="search" placeholder="Search the universe" autocomplete="off">
+                <button class="btn" type="submit">Search</button>
+            </form>
+        </header>
+
+        <main id="main-content">
+            <section class="hero characters-page__hero" aria-labelledby="characters-hero-title">
+                <img class="hero__background" src="../assets/images/Backgrounds/imge-spider3.jpg" alt="" aria-hidden="true">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">Every mask has a story</p>
+                    <h1 id="characters-hero-title">MEET THE SPIDER-HEROES</h1>
+                    <p class="hero__description">From Peter Parker to Miles Morales and Gwen Stacy, meet the heroes whose courage shapes the Spider-Man Universe.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-primary" href="#characters">Meet the Characters</a>
+                        <a class="btn btn-outline-light" href="movies.html">Explore the Movies</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="characters" aria-labelledby="character-roster-title">
+                <h2 id="character-roster-title">Our Characters</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 mt-1">
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" src="../assets/images/characters/Tobey%20Maguire%20Era.jpg" alt="Tobey Maguire wearing the classic Spider-Man suit" width="400" height="600" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Peter Parker</h3>
+                                <p class="character-page__description text-secondary mb-2">A thoughtful hero who learns to carry the responsibility of protecting New York.</p>
+                                <p class="card-text text-secondary">Tobey Maguire</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" src="../assets/images/characters/andro.jpg" alt="Andrew Garfield wearing the Amazing Spider-Man suit" width="400" height="600" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Peter Parker</h3>
+                                <p class="character-page__description text-secondary mb-2">A curious, independent hero whose courage is tested by difficult choices.</p>
+                                <p class="card-text text-secondary">Andrew Garfield</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" src="../assets/images/characters/tome.jpg" alt="Tom Holland wearing the Spider-Man suit" width="400" height="600" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Peter Parker</h3>
+                                <p class="character-page__description text-secondary mb-2">A young hero balancing everyday life with the responsibility of being Spider-Man.</p>
+                                <p class="card-text text-secondary">Tom Holland</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" src="../assets/images/characters/Miles%20Morales.jpg" alt="Miles Morales in his black and red Spider-Man suit" width="400" height="600" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Miles Morales</h3>
+                                <p class="character-page__description text-secondary mb-2">A Brooklyn teenager discovering what it means to become his own kind of Spider-Man.</p>
+                                <p class="card-text text-secondary">Brooklyn's Spider-Man</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 bg-dark border-secondary text-light">
+                            <img class="card-img-top object-fit-cover" src="../assets/images/characters/Gwen%20Stacy.jpg" alt="Spider-Gwen wearing her white hood and spider suit" width="400" height="600" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spider-Gwen</h3>
+                                <p class="character-page__description text-secondary mb-2">Gwen Stacy is a drummer and hero who finds her own way to protect others.</p>
+                                <p class="card-text text-secondary">Gwen Stacy</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Spider-Man Universe V3</p>
+            <nav aria-label="Footer navigation">
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

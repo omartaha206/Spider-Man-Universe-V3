@@ -1,0 +1,42 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config/config.local.php
+config/secrets.php
+
+# Database backups
+*.sql
+*.sql.gz
+*.dump
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+!database/migrations.sql
+# User uploaded profile images
+assets/images/profiles/*
+!assets/images/profiles/.htaccess
+
+# Local audio files
+assets/sound/
+
+# User uploaded profile images
+assets/images/profiles/*
+!assets/images/profiles/.htaccess
+
+# Local audio files
+assets/sound/
